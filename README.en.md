@@ -6,7 +6,7 @@
 
 ### An AI infinite canvas for Codex: generate images, annotate edits, and run business design Skills.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](./LICENSE)
 [![Codex Plugin](https://img.shields.io/badge/Codex-Plugin-111827)](#install)
 [![MCP](https://img.shields.io/badge/MCP-Tools-2563eb)](./ai-canvas-codex-plugin/.mcp.json)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933)](./ai-canvas-codex-plugin/package.json)
@@ -251,4 +251,6 @@ http://127.0.0.1:43218/
 
 ## License
 
-MIT. See [LICENSE](./LICENSE).
+Original work is licensed under [MITNC-1.0](./LICENSE), which permits use, modification, distribution and commercial use subject to its terms. Third-party materials retain their own licenses.
+
+Anthropic, PBC, its affiliates and those acting on their behalf receive no rights, including for scraping, retention, training or evaluation. Independent users may still choose Claude, Claude Code or other tools for their own permitted uses.

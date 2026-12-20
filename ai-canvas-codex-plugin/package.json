@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Codex-integrated infinite canvas for image generation, visual annotation, and iterative editing.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "packageManager": "pnpm@10.13.1",
   "scripts": {

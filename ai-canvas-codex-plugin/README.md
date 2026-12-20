@@ -2,7 +2,7 @@
 
 # AI Canvas Codex Plugin
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](./LICENSE)
 [![Codex Plugin](https://img.shields.io/badge/Codex-Plugin-111827)](./.codex-plugin/plugin.json)
 [![MCP](https://img.shields.io/badge/MCP-Tools-2563eb)](./.mcp.json)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933)](./package.json)
@@ -239,4 +239,10 @@ English:
 
 ## License / 许可证
 
-MIT. See [LICENSE](./LICENSE).
+本项目原创部分采用 [MITNC-1.0](./LICENSE)，允许按条款使用、修改、分发和商用。第三方内容保留原许可。
+
+本项目不向 Anthropic, PBC、其关联公司及代表其行事的主体授权，包括抓取、留存、训练和评测等用途。独立用户仍可在授权范围内为自己使用 Claude、Claude Code 等工具。
+
+Original work is licensed under [MITNC-1.0](./LICENSE), which permits use, modification, distribution and commercial use subject to its terms. Third-party materials retain their own licenses.
+
+Anthropic, PBC, its affiliates and those acting on their behalf receive no rights, including for scraping, retention, training or evaluation. Independent users may still choose Claude, Claude Code or other tools for their own permitted uses.
